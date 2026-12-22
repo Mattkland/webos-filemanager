@@ -1,0 +1,20 @@
+{
+  "id": "org.mattkland.webosfilemgr",
+  "version": "0.1.0",
+  "vendor": "Mattkland",
+  "type": "web",
+  "main": "index.html",
+  "title": "Matts Files",
+  "appDescription": "A hyper-optimized file manager & IPK installer for old webOS TVs. Browse, download, install — no bloat.",
+  "icon": "icon.png",
+  "largeIcon": "icon-large.png",
+  "uiRevision": 2,
+  "requiredPermissions": [
+    "internetClient",
+    "access.sharedfiles",
+    "access.device-ids"
+  ],
+  "keywords": ["file", "manager", "ipk", "installer", "download", "lightweight"],
+  "noDeprecatedStyles": true,
+  "dockMode": true
+}

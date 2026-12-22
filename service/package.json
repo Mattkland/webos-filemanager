@@ -1,0 +1,6 @@
+{
+  "name": "org.mattkland.webosfilemgr.service",
+  "version": "0.1.0",
+  "main": "service.js",
+  "description": "File & IPK install service for Matts Files"
+}

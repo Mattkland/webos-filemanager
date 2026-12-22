@@ -1,0 +1,33 @@
+{
+  "id": "org.mattkland.webosfilemgr.service",
+  "description": "File & IPK install service for Matts Files",
+  "services": [
+    {
+      "name": "org.mattkland.webosfilemgr.service",
+      "description": "Install IPKs and list local files",
+      "commands": [
+        {
+          "name": "install",
+          "description": "Install an IPK file from a local path via arcm",
+          "public": true
+        },
+        {
+          "name": "list",
+          "description": "List files in a directory (for local/USB browsing)",
+          "public": true
+        },
+        {
+          "name": "download",
+          "description": "Download a URL to a file on disk (native, bypasses CORS)",
+          "public": true
+        }
+      ],
+      "events": [
+        {
+          "name": "log",
+          "description": "Progress/log line (plain text)"
+        }
+      ]
+    }
+  ]
+}

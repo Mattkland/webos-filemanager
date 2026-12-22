@@ -1,0 +1,14 @@
+{
+  "id": "org.mattkland.webosfilemgr",
+  "version": "0.1.0",
+  "type": "web",
+  "title": "Matts Files",
+  "iconUri": "https://raw.githubusercontent.com/Mattkland/webos-filemanager/main/icon.png",
+  "sourceUrl": "https://github.com/Mattkland/webos-filemanager",
+  "rootRequired": true,
+  "ipkUrl": "https://github.com/Mattkland/webos-filemanager/releases/latest/download/org.mattkland.webosfilemgr_0.1.0_all.ipk",
+  "ipkSize": 13519,
+  "ipkHash": {
+    "sha256": "834d0c58da4b3a9fbdcf7fb1e7428512de6bc3308973aac91f301984f48b6be5"
+  }
+}
